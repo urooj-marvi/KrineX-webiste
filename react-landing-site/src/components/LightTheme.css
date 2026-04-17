@@ -1,0 +1,372 @@
+/* Premium Light Theme - Orange, White, Blue */
+
+:root {
+  /* Light Theme Colors */
+  --light-bg-primary: #ffffff;
+  --light-bg-secondary: #f8f9fa;
+  --light-bg-tertiary: #f0f2f5;
+  --light-bg-card: #ffffff;
+  --light-bg-hover: #f5f7fa;
+  
+  /* Orange Accent Colors */
+  --orange-primary: #ff6b35;
+  --orange-secondary: #ff8c42;
+  --orange-light: #ffb380;
+  --orange-gradient: linear-gradient(135deg, #ff6b35 0%, #ff8c42 100%);
+  --orange-glow: rgba(255, 107, 53, 0.3);
+  
+  /* Blue Accent Colors */
+  --blue-primary: #1e88e5;
+  --blue-secondary: #42a5f5;
+  --blue-light: #90caf9;
+  --blue-gradient: linear-gradient(135deg, #1e88e5 0%, #42a5f5 100%);
+  --blue-glow: rgba(30, 136, 229, 0.3);
+  
+  /* Text Colors */
+  --text-primary: #2c3e50;
+  --text-secondary: #546e7a;
+  --text-muted: #90a4ae;
+  
+  /* Border Colors */
+  --border-color: #e0e0e0;
+  --border-hover: #bdbdbd;
+  
+  /* Status Colors */
+  --success: #4caf50;
+  --warning: #ff9800;
+  --error: #f44336;
+  --info: #2196f3;
+}
+
+/* Global Light Theme */
+body.light-theme {
+  background: var(--light-bg-primary);
+  color: var(--text-primary);
+}
+
+/* Dashboard Light Theme */
+.dashboard.light-theme {
+  background: var(--light-bg-secondary);
+}
+
+/* Navigation Light */
+.light-theme .dashboard-nav {
+  background: var(--light-bg-primary);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.light-theme .dashboard-logo h2 {
+  background: var(--orange-gradient);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.light-theme .menu-toggle {
+  color: var(--text-primary);
+}
+
+.light-theme .menu-toggle:hover {
+  color: var(--orange-primary);
+}
+
+.light-theme .user-avatar {
+  background: var(--orange-gradient);
+  box-shadow: 0 4px 12px var(--orange-glow);
+}
+
+.light-theme .user-name {
+  color: var(--text-primary);
+}
+
+.light-theme .user-role {
+  color: var(--text-secondary);
+}
+
+.light-theme .logout-btn {
+  background: var(--blue-gradient);
+  box-shadow: 0 4px 15px var(--blue-glow);
+}
+
+.light-theme .logout-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px var(--blue-glow);
+}
+
+/* Sidebar Light */
+.light-theme .dashboard-sidebar {
+  background: var(--light-bg-primary);
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.05);
+  border-right: 1px solid var(--border-color);
+}
+
+.light-theme .sidebar-header {
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.light-theme .close-sidebar {
+  color: var(--text-secondary);
+}
+
+.light-theme .close-sidebar:hover {
+  color: var(--orange-primary);
+}
+
+.light-theme .sidebar-btn {
+  color: var(--text-secondary);
+  border-left: 3px solid transparent;
+}
+
+.light-theme .sidebar-btn:hover {
+  background: var(--light-bg-hover);
+  color: var(--text-primary);
+}
+
+.light-theme .sidebar-btn.active {
+  background: linear-gradient(90deg, rgba(255, 107, 53, 0.1) 0%, transparent 100%);
+  color: var(--orange-primary);
+  border-left-color: var(--orange-primary);
+  font-weight: 600;
+}
+
+/* Main Content Light */
+.light-theme .dashboard-main {
+  background: var(--light-bg-secondary);
+}
+
+.light-theme .main-header h1 {
+  color: var(--text-primary);
+}
+
+.light-theme .subtitle {
+  color: var(--text-secondary);
+}
+
+.light-theme .primary-btn {
+  background: var(--orange-gradient);
+  box-shadow: 0 4px 15px var(--orange-glow);
+}
+
+.light-theme .primary-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px var(--orange-glow);
+}
+
+/* Stats Cards Light */
+.light-theme .stat-card {
+  background: var(--light-bg-card);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid var(--border-color);
+}
+
+.light-theme .stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  border-color: var(--orange-primary);
+}
+
+.light-theme .stat-body h3 {
+  color: var(--text-primary);
+}
+
+.light-theme .stat-body p {
+  color: var(--text-secondary);
+}
+
+.light-theme .stat-change.positive {
+  background: rgba(76, 175, 80, 0.1);
+  color: var(--success);
+}
+
+/* Dashboard Cards Light */
+.light-theme .dashboard-card {
+  background: var(--light-bg-card);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid var(--border-color);
+}
+
+.light-theme .card-header h2 {
+  color: var(--text-primary);
+}
+
+.light-theme .text-btn {
+  color: var(--blue-primary);
+}
+
+.light-theme .text-btn:hover {
+  color: var(--blue-secondary);
+}
+
+/* Table Light */
+.light-theme .data-table th {
+  background: var(--light-bg-tertiary);
+  color: var(--text-secondary);
+  border-bottom: 2px solid var(--border-color);
+}
+
+.light-theme .data-table td {
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+.light-theme .data-table tbody tr:hover {
+  background: var(--light-bg-hover);
+}
+
+/* Status Badges Light */
+.light-theme .status-badge.pending {
+  background: rgba(255, 152, 0, 0.1);
+  color: var(--warning);
+}
+
+.light-theme .status-badge.shipped {
+  background: rgba(33, 150, 243, 0.1);
+  color: var(--info);
+}
+
+.light-theme .status-badge.delivered {
+  background: rgba(76, 175, 80, 0.1);
+  color: var(--success);
+}
+
+/* Products List Light */
+.light-theme .product-item {
+  background: var(--light-bg-tertiary);
+  border: 1px solid var(--border-color);
+}
+
+.light-theme .product-item:hover {
+  background: var(--light-bg-hover);
+  border-color: var(--orange-primary);
+}
+
+.light-theme .product-info h4 {
+  color: var(--text-primary);
+}
+
+.light-theme .product-info p {
+  color: var(--text-secondary);
+}
+
+.light-theme .product-revenue {
+  color: var(--orange-primary);
+}
+
+/* Quick Actions Light */
+.light-theme .action-btn {
+  background: var(--light-bg-card);
+  border: 1.5px dashed var(--border-color);
+  color: var(--text-secondary);
+}
+
+.light-theme .action-btn:hover {
+  background: var(--light-bg-primary);
+  border-color: var(--orange-primary);
+  color: var(--orange-primary);
+  box-shadow: 0 4px 15px var(--orange-glow);
+}
+
+/* Modal Light */
+.light-theme .modal-overlay {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.light-theme .modal-content {
+  background: var(--light-bg-card);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.light-theme .modal-content h2 {
+  color: var(--text-primary);
+}
+
+.light-theme .modal-content label {
+  color: var(--text-primary);
+}
+
+.light-theme .modal-content input,
+.light-theme .modal-content select,
+.light-theme .modal-content textarea {
+  background: var(--light-bg-primary);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+.light-theme .modal-content input:focus,
+.light-theme .modal-content select:focus,
+.light-theme .modal-content textarea:focus {
+  border-color: var(--orange-primary);
+  box-shadow: 0 0 0 3px var(--orange-glow);
+}
+
+.light-theme .modal-content input::placeholder,
+.light-theme .modal-content textarea::placeholder {
+  color: var(--text-muted);
+}
+
+/* Buttons Light */
+.light-theme button[style*="background: #4caf50"],
+.light-theme button[style*="background: rgb(76, 175, 80)"] {
+  background: var(--success) !important;
+  box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+}
+
+.light-theme button[style*="background: #f44336"],
+.light-theme button[style*="background: rgb(244, 67, 54)"] {
+  background: var(--error) !important;
+  box-shadow: 0 4px 15px rgba(244, 67, 54, 0.3);
+}
+
+.light-theme button[style*="background: #ff9800"],
+.light-theme button[style*="background: rgb(255, 152, 0)"] {
+  background: var(--orange-primary) !important;
+  box-shadow: 0 4px 15px var(--orange-glow);
+}
+
+/* Scrollbar Light */
+.light-theme ::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+.light-theme ::-webkit-scrollbar-track {
+  background: var(--light-bg-secondary);
+}
+
+.light-theme ::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 5px;
+}
+
+.light-theme ::-webkit-scrollbar-thumb:hover {
+  background: var(--orange-primary);
+}
+
+/* Notification Popup Light */
+.light-theme .notification-popup {
+  background: var(--light-bg-card);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+.light-theme .notification-popup h3 {
+  color: var(--text-primary);
+}
+
+.light-theme .notification-popup p {
+  color: var(--text-secondary);
+}
+
+/* Theme Toggle Button */
+.light-theme .theme-toggle {
+  background: var(--orange-gradient);
+  box-shadow: 0 4px 20px var(--orange-glow);
+}
+
+.light-theme .theme-toggle:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 30px var(--orange-glow);
+}

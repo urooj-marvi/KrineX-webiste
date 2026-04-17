@@ -1,0 +1,11 @@
+package com.krinix.repository;
+
+import com.krinix.model.Order;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+import java.util.List;
+
+@Repository
+public interface OrderRepository extends JpaRepository<Order, Long> {
+    List<Order> findByStatusIn(List<String> statuses);
+}

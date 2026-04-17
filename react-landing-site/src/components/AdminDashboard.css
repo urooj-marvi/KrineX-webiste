@@ -1,0 +1,24 @@
+/* Admin Dashboard Specific Styles */
+
+/* Admin-specific color overrides */
+.dashboard.dark-theme .sidebar-btn.active {
+  background: linear-gradient(90deg, rgba(255, 0, 0, 0.15) 0%, transparent 100%);
+  color: #ff6b6b;
+  border-left-color: #ff0000;
+}
+
+.dashboard.dark-theme .user-avatar {
+  background: linear-gradient(135deg, #ff0000 0%, #cc0000 100%);
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+}
+
+/* Admin stat cards with red theme */
+.admin-stat-card {
+  background: rgba(255, 0, 0, 0.05);
+  border-color: rgba(255, 0, 0, 0.2);
+}
+
+.admin-stat-card:hover {
+  border-color: rgba(255, 0, 0, 0.5);
+  box-shadow: 0 8px 30px rgba(255, 0, 0, 0.2);
+}
